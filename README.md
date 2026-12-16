@@ -1,11 +1,10 @@
 # Calculadora de estacion de servicio
 
-Aplicacion web en Flask para calcular planillas de surtidores y cierres de caja.
+Aplicacion web en Python para calcular planillas de surtidores y cierres de caja.
 
 ## Ejecutar localmente
 
 ```powershell
-python -m pip install -r requirements.txt
 python app.py
 ```
 
